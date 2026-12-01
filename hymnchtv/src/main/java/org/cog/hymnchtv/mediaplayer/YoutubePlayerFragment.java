@@ -86,7 +86,7 @@ public class YoutubePlayerFragment extends BaseFragment {
     private SharedPreferences mSharedPref;
 
     /**
-     * Create a new instance of MediaExoPlayerFragment, providing "bundle" and a nullable callback onEnd as argument.
+     * Create a new instance of YoutubePlayerFragment, providing "bundle" and a nullable callback onEnd as argument.
      */
     public static YoutubePlayerFragment getInstance(Bundle args, @Nullable ContentHandler contentHandler) {
         YoutubePlayerFragment youtubePlayer = new YoutubePlayerFragment(contentHandler);
@@ -295,6 +295,7 @@ public class YoutubePlayerFragment extends BaseFragment {
                     youTubePlayer.setPlaybackRate(rate);
                 });
 
+        // End youtube player and hide UI
         youTubePlayerView.getPlayerUiController().setHideScreenAction(hideScreenActionIcon,
                 view -> youTubePlayerView.setVisibility(View.GONE)
         );

@@ -187,6 +187,7 @@ public class LyricsEnglishRecord {
         if (mLyricsEnglish != null) {
             mLyricsEnglish = mLyricsEnglish.replaceAll( "<div class=\"chord-container hidden\">.+?</div></div></div></div>", "</div>");
             mLyricsEnglish = mLyricsEnglish.replaceAll("(?s)<div class=\"chorus chord-container hidden\" data-label=\"Chorus\">.+?</div></div></div></div>", "</div>");
+            mLyricsEnglish = mLyricsEnglish.replaceAll("<span class=.*?\"></span>", "");
         }
         return (!TextUtils.isEmpty(mLyricsEnglish));
     }

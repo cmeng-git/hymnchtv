@@ -1,9 +1,10 @@
 Project hymnchtv Release Notes
 =========================================================================
-Version:        2.9.5 (209050)
-Release Date:   11/06/2026
+Version:        2.9.5 (209051)
+Release Date:   12/01/2026
 Author:         cmeng
 - Resolve English lyrics online web scrapping accidentally removes Chorus during content cleanup before saving to DB.
+- Remove <span> elements during scrapping to avoid English lyrics diplay in column.
 - Show Download Manager failure reason code when apk download failed.
 
 Observation:

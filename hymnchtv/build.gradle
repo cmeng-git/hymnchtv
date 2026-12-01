@@ -9,7 +9,7 @@ android {
         applicationId = 'org.cog.hymnchtv'
 
         // End digit - change to force update with same version number
-        versionCode 209050
+        versionCode 209051
         versionName "2.9.5"
 
         minSdkVersion rootProject.minSdk
@@ -35,7 +35,8 @@ android {
 
         debug {
             debuggable = true
-            minifyEnabled = false
+            // optimization { enable = true }
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
     buildFeatures {
@@ -102,8 +103,8 @@ dependencies {
         transitive = false
     }
 
-    annotationProcessor 'com.github.bumptech.glide:compiler:5.0.9'
-    implementation 'com.github.bumptech.glide:glide:5.0.9'
+    annotationProcessor 'com.github.bumptech.glide:compiler:5.0.10'
+    implementation 'com.github.bumptech.glide:glide:5.0.10'
     implementation 'com.github.yalantis:ucrop:2.2.10'
     // implementation 'com.github.qichuan:android-opencc:1.2.0'
 

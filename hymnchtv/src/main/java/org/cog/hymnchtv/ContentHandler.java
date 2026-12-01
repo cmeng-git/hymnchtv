@@ -146,6 +146,7 @@ public class ContentHandler extends BaseActivity {
 
     static {
         DB_Links.put(65, "D65耶稣大名");
+        DB_Links.put(113, "D113何等权柄耶稣的名");
         DB_Links.put(199, "D199荣耀的主");
         DB_Links.put(205, "D205活水涌流");
         DB_Links.put(245, "D245路途遥远");
